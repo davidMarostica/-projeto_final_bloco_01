@@ -1,0 +1,19 @@
+{
+  "name": "projeto_final_bloco_01",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/menu-basico.js",
+    "dev": "ts-node src/menu-basico.ts",
+    "watch": "ts-node --watch src/menu-basico.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0",
+    "@types/readline-sync": "^1.4.4"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
